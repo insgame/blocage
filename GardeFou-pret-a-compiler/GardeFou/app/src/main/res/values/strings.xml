@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Garde-Fou</string>
+    <string name="a11y_description">Détecte l\'application au premier plan pour appliquer vos blocages et limites de temps.</string>
+</resources>

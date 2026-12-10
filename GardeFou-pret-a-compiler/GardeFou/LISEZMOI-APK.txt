@@ -1,0 +1,17 @@
+COMPILER L'APK DE GARDE-FOU
+===========================
+
+Option A : GitHub (rien a installer)
+  1. Cree un depot GitHub (prive, c'est gratuit) et envoie-y tout le contenu de ce dossier,
+     y compris le dossier cache .github
+  2. Onglet "Actions" -> "Build APK" -> attends ~4 minutes
+  3. Ouvre l'execution terminee -> "Artifacts" -> telecharge GardeFou-apk (zip contenant app-debug.apk)
+  4. Copie l'APK sur le telephone et installe-le (autorise "sources inconnues" si demande)
+
+Option B : Android Studio
+  1. File -> Open -> choisis ce dossier, laisse Gradle se synchroniser
+  2. Build -> Build Bundle(s) / APK(s) -> Build APK(s)
+  3. Fichier genere : app/build/outputs/apk/debug/app-debug.apk
+
+Option C : ligne de commande (JDK 17 + Android SDK + Gradle 8.7)
+  gradle :app:assembleDebug
